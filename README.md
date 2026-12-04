@@ -11,6 +11,10 @@ This repository provides the source CAD assembly as well as the intermediate res
 ![screenshot](04_Rendering/screenshot/Sportbike_Colors-random_chapter4.png)
 *Final rendering of the fully materialized sportbike model*
 
+## License
+
+These sample files are exclusively available for use with RapidPipeline tutorials and RapidPipeline showcases. Any further use (including, but not limited to commercial use, modifications, training, and other use cases than the aforementioned ones) requires a separate license from DGG, and from the creator of the original CAD model.
+
 ## Overview
 
 | Step | Preview | Files | Content |
