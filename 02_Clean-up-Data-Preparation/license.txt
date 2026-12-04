@@ -1,0 +1,1 @@
+These sample files are exclusively available for use with RapidPipeline tutorials and RapidPipeline showcases. Any further use (including, but not limited to commercial use, modifications, training, and other use cases than the aforementioned ones) requires a separate license from DGG, and from the creator of the original CAD model.
